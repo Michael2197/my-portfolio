@@ -40,11 +40,11 @@ export const projects: Project[] = [
     slug: 'FS GYM',
   },
   {
-    title: 'ERP System',
+    title: 'ERP/HMS Systems',
     description:
-      'An ERP system to manage core business operations like inventory, sales, and reporting.',
+      'An ERP system to manage core business operations like inventory, medical fields, sales, and reporting.',
     logo: '/logos/vercel.svg',
-    link: 'https://github.com/Michael2197/ERP-System.git',
+    link: 'https://github.com/Michael2197/HMS-System.git',
     slug: 'ERP System',
   },
 ];
