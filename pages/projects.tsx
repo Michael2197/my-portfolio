@@ -6,7 +6,7 @@ import styles from '@/styles/ProjectsPage.module.css';
 const ProjectsPage = () => {
   return (
     <div className={styles.layout}>
-      <h1 className={styles.pageTitle}>My Projects</h1>
+      <h1 className={styles.pageTitle}>Project Samples</h1>
       <p className={styles.pageSubtitle}>
         Here&apos;s a collection of my recent work.You can check out my GitHub to explore the rest of my projects, which highlight my skills in web development, design, and problem-solving.
       </p>

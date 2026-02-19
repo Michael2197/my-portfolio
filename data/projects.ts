@@ -39,4 +39,12 @@ export const projects: Project[] = [
     link: 'https://github.com/Michael2197/Gym-website-Full-stack-Native-',
     slug: 'FS GYM',
   },
+  {
+    title: 'ERP System',
+    description:
+      'An ERP system to manage core business operations like inventory, sales, and reporting.',
+    logo: '/logos/vercel.svg',
+    link: 'https://github.com/Michael2197/ERP-System.git',
+    slug: 'ERP System',
+  },
 ];

@@ -48,4 +48,10 @@ const ArticlesPage = () => {
   );
 };
 
+export async function getStaticProps() {
+  return {
+    props: { title: 'Resume' },
+  };
+}
+
 export default ArticlesPage;

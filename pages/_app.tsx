@@ -15,9 +15,11 @@ function MyApp({ Component, pageProps }: AppProps) {
     }
   }, []);
 
+  const pageTitle = typeof pageProps.title === 'string' ? pageProps.title : 'Home';
+
   return (
     <Layout>
-      <Head title={`Michael Milad | ${pageProps.title}`} />
+      <Head title={`Michael Milad | ${pageTitle}`} />
       <Component {...pageProps} />
     </Layout>
   );
