@@ -21,7 +21,9 @@ const CustomHead = ({ title }: CustomHeadProps) => {
         property="og:description"
         content="Frontend React developer building websites that you'd like to use."
       />
-     
+     <meta property="og:image" content="" />
+      <meta property="og:url" content="https://vscode-portfolio.vercel.app" />
+      <meta name="twitter:card" content="summary_large_image" />
     </Head>
   );
 };
