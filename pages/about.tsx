@@ -5,7 +5,7 @@ const AboutPage = () => {
     <div className={styles.container}>
       <div className={styles.content}>
         <h1 className={styles.title}>Michael Milad</h1>
-        <div className={styles.subtitle}>Software Engineer</div>
+        <div className={styles.subtitle}>Front React Developer</div>
 
          <div className={styles.aboutContent}>
           <section className={styles.section}>
