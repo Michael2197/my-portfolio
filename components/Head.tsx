@@ -10,11 +10,11 @@ const CustomHead = ({ title }: CustomHeadProps) => {
       <title>{title}</title>
       <meta
         name="description"
-        content="Michael Milad is an avid full stack web developer building websites and applications you'd love to use"
+        content="Michael Milad is a frontend React developer building modern, responsive websites and applications"
       />
       <meta
         name="keywords"
-        content="michael ranganath, michael, ranganath, web developer portfolio, michael web developer, michael developer, mern stack, michael ranganath portfolio, vscode-portfolio"
+        content="michael milad, frontend developer, react developer, next.js developer, web developer portfolio, frontend react developer egypt"
       />
       <meta property="og:title" content="Michael Milad's Portfolio" />
       <meta
@@ -22,7 +22,7 @@ const CustomHead = ({ title }: CustomHeadProps) => {
         content="Frontend React developer building websites that you'd like to use."
       />
       <meta property="og:image" content="/og/og-image.png" />
-      <meta property="og:url" content="https://vscode-portfolio.vercel.app" />
+      <meta property="og:url" content="https://my-portfolio-omega-six-92.vercel.app" />
       <meta name="twitter:card" content="summary_large_image" />
     </Head>
   );
