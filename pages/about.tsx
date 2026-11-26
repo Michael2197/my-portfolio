@@ -10,7 +10,7 @@ const AboutPage = () => {
          <div className={styles.aboutContent}>
           <section className={styles.section}>
             <p className={styles.paragraph}>
-              Hey! I&apos;m a Software Engineer based in Cairo, Egypt, specializing in Next.js and the React ecosystem.
+              Hey! I&apos;m a Frontend Developer based in Cairo, Egypt, specializing in Next.js and the React ecosystem.
                I&apos;m passionate about building modern, responsive, and user-friendly web applications,
                 as well as enterprise systems like ERP platforms. 
             </p>
