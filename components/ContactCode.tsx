@@ -4,7 +4,7 @@ const contactItems = [
   {
     social: 'email',
     link: 'Michaelmilad2110@gmail.com',
-    href: 'michaelmilad2110@gmail.com',
+    href: 'mailto:michaelmilad2110@gmail.com',
   },
 
   {
@@ -28,7 +28,7 @@ const contactItems = [
   {
     social: 'facebook',
     link: 'Michael milad',
-    href: 'https://facebook.com/MiCkEy.OonE',
+    href: 'https://www.facebook.com/share/1CNjCeDuYf/?mibextid=wwXIfr',
   },
 
   {
