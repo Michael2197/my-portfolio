@@ -16,6 +16,11 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
       rel="noopener noreferrer"
       className={styles.card}
     >
+      {project.image && (
+  <div className={styles.shotWrapper}>
+    <Image src={project.image} alt={project.title} fill className={styles.shot} />
+  </div>
+)}
       <div className={styles.content}>
         <div className={styles.logoWrapper}>
           <Image
