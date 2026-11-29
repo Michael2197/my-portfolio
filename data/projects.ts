@@ -13,6 +13,7 @@ export const projects: Project[] = [
     description:
       'AI assistant UI with chat, voice input and face emotion tracking. React, TypeScript, MUI.',
     logo: '/logos/driwwwle.svg',
+    image:'/shots/lucia.png',
     link: 'https://github.com/Michael2197/LuciaAI.git',
     slug: 'Lucia AI',
   },
