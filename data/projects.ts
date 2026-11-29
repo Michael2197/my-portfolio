@@ -7,6 +7,22 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+   {
+    title: 'Lucia AI',
+    description:
+      'AI assistant UI with chat, voice input and face emotion tracking. React, TypeScript, MUI.',
+    logo: '/logos/driwwwle.svg',
+    link: 'https://github.com/Michael2197/LuciaAI.git',
+    slug: 'Lucia AI',
+  },
+  {
+    title: 'ERP System',
+    description:
+      'ERP/CRM dashboard with quotes, invoices, payments and reports. React, Redux, Ant Design.',
+    logo: '/logos/vercel.svg',
+    link: 'https://github.com/Michael2197/ERP-System.git',
+    slug: 'ERP System',
+  },
   {
     title: 'Furniture Store 3D',
     description:
@@ -16,12 +32,12 @@ export const projects: Project[] = [
     slug: 'Furniture Store 3D',
   },
    {
-    title: 'ERP/HMS Systems',
+    title: 'HMS System',
     description:
       'Front end of a modular ERP with 15+ business modules, role-based access, and interactive dashboards and charts. React, TypeScript, MUI, Electron.',
     logo: '/logos/vercel.svg',
     link: 'https://github.com/Michael2197/HMS-System.git',
-    slug: 'ERP System',
+    slug: 'HMS System',
   },
   {
     title: 'FS Restrunt Website',
