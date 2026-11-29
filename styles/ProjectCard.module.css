@@ -6,7 +6,6 @@
   cursor: pointer;
   overflow: hidden;
   position: relative;
-  height: 250px;
   border: 1px solid rgba(255, 255, 255, 0.08);
   transition: all 0.25s ease;
   text-decoration: none;
@@ -133,4 +132,14 @@
 
 .underline:hover {
   background-size: 100% 88%;
+}
+.shotWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.shot {
+  object-fit: cover;
+  object-position: top;
 }
