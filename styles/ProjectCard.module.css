@@ -143,15 +143,3 @@
   object-fit: cover;
   object-position: top;
 }
-.shotWrapper {
-  overflow: hidden;
-}
-
-.shot {
-  transition: transform 0.6s ease;
-  transform-origin: 50% 35%;
-}
-
-.card:hover .shot {
-  transform: scale(2.2);
-}
