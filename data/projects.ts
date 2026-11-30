@@ -57,6 +57,7 @@ export const projects: Project[] = [
     description:
       'Full-stack gym website with registration, login, class booking, and an admin panel. PHP, MySQL.',
     logo: '/logos/coolify.svg',
+    image:'/shots/gym.png',
     link: 'https://github.com/Michael2197/Gym-website-Full-stack-Native-',
     slug: 'FS GYM',
   },
