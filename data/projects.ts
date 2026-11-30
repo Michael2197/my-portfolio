@@ -40,6 +40,7 @@ export const projects: Project[] = [
     description:
       'Front end of a modular ERP with 15+ business modules, role-based access, and interactive dashboards and charts. React, TypeScript, MUI, Electron.',
     logo: '/logos/vercel.svg',
+    image:'/shots/hms.png',
     link: 'https://github.com/Michael2197/HMS-System.git',
     slug: 'HMS System',
   },
