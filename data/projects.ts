@@ -31,6 +31,7 @@ export const projects: Project[] = [
     description:
       'Furniture store with an interactive 3D product viewer: rotate, zoom, and color options based on stock.',
     logo: '/logos/driwwwle.svg',
+    image:'/shots/micfur.png',
     link: 'https://github.com/Michael2197/MICFUR.git',
     slug: 'Furniture Store 3D',
   },
