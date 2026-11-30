@@ -45,12 +45,13 @@ export const projects: Project[] = [
     slug: 'HMS System',
   },
   {
-    title: 'FS Restrunt Website',
+    title: 'Travel Tales',
     description:
-      'Full-stack restaurant site with menu, table booking, and contact pages. React.js, PHP.',
+      'Travel website with destinations and a trip booking form. Next.js, React.',
     logo: '/logos/vsc.svg', 
-    link: 'https://github.com/Michael2197/Restrunt',
-    slug: 'FS Restrunt ',
+    image:'/shots/travel.png',
+    link: 'https://github.com/Michael2197/travel-tales.git',
+    slug: 'Travel tales ',
   },
   {
     title: 'FS Gym Platform',
