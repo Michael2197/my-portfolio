@@ -22,6 +22,7 @@ export const projects: Project[] = [
     description:
       'ERP/CRM dashboard with quotes, invoices, payments and reports. React, Redux, Ant Design.',
     logo: '/logos/vercel.svg',
+    image:'/shots/erp.png',
     link: 'https://github.com/Michael2197/ERP-System.git',
     slug: 'ERP System',
   },
